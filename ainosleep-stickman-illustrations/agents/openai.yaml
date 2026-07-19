@@ -1,0 +1,6 @@
+interface:
+  display_name: "AINoSleep 火柴人配图"
+  short_description: "为中文文章生成黑白低强度轻表情火柴人配图"
+  default_prompt: "Use $ainosleep-stickman-illustrations to 为这篇中文文章设计并生成几张 AINoSleep 黑白低强度轻表情火柴人正文配图。"
+policy:
+  allow_implicit_invocation: true
